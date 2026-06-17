@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Users, Plus, X, Linkedin, Mail, MessageSquare, Copy, Check, Phone, Edit2, Trash2, Star, Send, Loader2, RefreshCw, Globe } from 'lucide-react';
+import { Users, Plus, X, Linkedin, Mail, MessageSquare, Copy, Check, Phone, Edit2, Trash2, Star, Send, Loader2, RefreshCw, Globe, Clock } from 'lucide-react';
 import GlassCard from '../components/GlassCard';
 import { supabase } from '../lib/supabase';
 import { fetchUsers, mapUserToContact } from '../lib/jsonplaceholder';
